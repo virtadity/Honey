@@ -48,7 +48,7 @@ docker compose up -d
 ```
 3. Run any benchmark script via spark-submit:
 ```bash
-docker exec -it spark-client /opt/spark/bin/spark-submit /opt/spark/src/honey/01_join_optimization.py
+docker exec -it spark-client /opt/spark/bin/spark-submit /opt/spark/src/honey/join_optimization.py
 ```
 4. Inspect execution plans and metrics:
 Open http://localhost:8080 for the Cluster Master UI and http://localhost:4040 while a job is running for detailed DAGs, SQL plans, and Shuffle/Spill metrics.
