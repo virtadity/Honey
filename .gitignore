@@ -19,3 +19,9 @@ metastore_db/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Данные и временные файлы Spark
+data/*.parquet
+data/*.csv
+data/test_*
+
