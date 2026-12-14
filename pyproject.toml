@@ -1,0 +1,18 @@
+[project]
+name = "honey"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "virtadity", email = "virtadity@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pyspark==3.5.10",
+]
+
+[project.scripts]
+honey = "honey:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
